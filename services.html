@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services — KL 08 CREATIONS</title>
+    <meta name="description" content="KL 08 CREATIONS offers video production, web series, photography, documentaries and cinematic reels from Kerala, India. We don't just create content — we create experiences.">
+
+    <!-- Google Fonts: Space Grotesk & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+
+    <!-- SVG Grain Filter -->
+    <svg class="svg-filters" style="display:none;">
+        <filter id="film-grain">
+            <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch"/>
+            <feColorMatrix type="saturate" values="0"/>
+        </filter>
+    </svg>
+
+    <!-- Global Film Grain -->
+    <div class="grain-overlay" aria-hidden="true"></div>
+
+    <!-- Page Transition Overlay -->
+    <div id="page-transition-overlay"></div>
+
+    <!-- HEADER — Preserved exactly -->
+    <header class="header" id="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="logo-container" aria-label="KL 08 CREATIONS Home">
+                <img src="assets/images/logo.jpg" alt="KL 08 CREATIONS" class="logo-image">
+            </a>
+
+            <nav class="desktop-nav" aria-label="Main Navigation">
+                <a href="work.html" class="nav-link">WORK</a>
+                <a href="services.html" class="nav-link">SERVICES</a>
+                <a href="about.html" class="nav-link">ABOUT</a>
+                <a href="contact.html" class="nav-link">CONTACT</a>
+            </nav>
+
+            <a href="mailto:hello@kl08creations.com" class="header-cta">
+                <span>START A PROJECT</span>
+                <span class="cta-arrow">&rarr;</span>
+            </a>
+
+            <button class="mobile-menu-toggle" id="menu-toggle" aria-expanded="false" aria-label="Toggle Navigation Menu">
+                <span class="menu-text">MENU</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Full-Screen Navigation Overlay -->
+    <div class="mobile-nav-overlay" id="mobile-overlay" aria-hidden="true">
+        <div class="mobile-overlay-header">
+            <div class="logo-container">
+                <img src="assets/images/logo.jpg" alt="KL 08 CREATIONS" class="logo-image">
+            </div>
+            <button class="mobile-menu-close" id="menu-close" aria-label="Close Navigation Menu">
+                <span>CLOSE</span>
+            </button>
+        </div>
+        <div class="mobile-nav-content">
+            <nav class="mobile-nav-links">
+                <a href="work.html" class="mobile-link">WORK</a>
+                <a href="services.html" class="mobile-link">SERVICES</a>
+                <a href="about.html" class="mobile-link">ABOUT</a>
+                <a href="contact.html" class="mobile-link">CONTACT</a>
+            </nav>
+            <div class="mobile-nav-footer">
+                <a href="mailto:hello@kl08creations.com" class="mobile-cta">
+                    <span>START A PROJECT</span>
+                    <span class="cta-arrow">&rarr;</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- SERVICES HERO / INTRO -->
+        <section class="services-intro" id="services-hero" aria-labelledby="services-headline">
+            <div class="services-intro-bg">
+                <div class="services-intro-glow" aria-hidden="true"></div>
+            </div>
+            <div class="services-intro-content">
+                <span class="services-intro-tag page-hero-tag">OUR SERVICES</span>
+                <h1 class="services-intro-headline" id="services-headline">
+                    <span class="services-headline-line">
+                        <span class="hero-word"><span class="hero-word-inner" style="--word-idx:0">WE</span></span>
+                        <span class="hero-word"><span class="hero-word-inner" style="--word-idx:1">DON&rsquo;T</span></span>
+                        <span class="hero-word"><span class="hero-word-inner" style="--word-idx:2">JUST</span></span>
+                    </span>
+                    <span class="services-headline-line">
+                        <span class="hero-word"><span class="hero-word-inner" style="--word-idx:3">CREATE</span></span>
+                        <span class="hero-word"><span class="hero-word-inner" style="--word-idx:4">CONTENT.</span></span>
+                    </span>
+                    <span class="services-headline-line services-headline-line--accent">
+                        <span class="hero-word"><span class="hero-word-inner" style="--word-idx:5">WE</span></span>
+                        <span class="hero-word"><span class="hero-word-inner" style="--word-idx:6">CREATE</span></span>
+                    </span>
+                    <span class="services-headline-line">
+                        <span class="hero-word"><span class="hero-word-inner" style="--word-idx:7">EXPERIENCES.</span></span>
+                    </span>
+                </h1>
+                <p class="services-intro-sub page-hero-sub">Premium cinematic media services crafted in Kerala, India.</p>
+            </div>
+        </section>
+
+        <!-- SERVICE 01 — VIDEO PRODUCTION -->
+        <section class="service-section cinematic-zone-inner" id="svc-01">
+            <div class="service-bg-wrap">
+                <img src="assets/images/services/video-production.jpg" alt="Video Production" class="service-bg-img">
+                <div class="service-bg-overlay"></div>
+            </div>
+            <div class="service-content-wrap">
+                <div class="service-content">
+                    <span class="service-number">01</span>
+                    <h2 class="service-title kinetic-title-scroll">
+                        <span class="service-title-line">VIDEO</span>
+                        <span class="service-title-line">PRODUCTION</span>
+                    </h2>
+                    <p class="service-desc reveal-up" style="--reveal-idx:0">
+                        From concept to final cut,<br>
+                        we create cinematic video experiences.
+                    </p>
+                    <a href="contact.html" class="service-link reveal-up" style="--reveal-idx:1" aria-label="Explore Video Production">
+                        <span>EXPLORE</span>
+                        <span class="service-link-arrow">&rarr;</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICE 02 — WEB SERIES -->
+        <section class="service-section cinematic-zone-inner" id="svc-02">
+            <div class="service-bg-wrap">
+                <img src="assets/images/services/web-series.jpg" alt="Web Series" class="service-bg-img">
+                <div class="service-bg-overlay"></div>
+            </div>
+            <div class="service-content-wrap">
+                <div class="service-content">
+                    <span class="service-number">02</span>
+                    <h2 class="service-title kinetic-title-scroll">
+                        <span class="service-title-line">WEB</span>
+                        <span class="service-title-line">SERIES</span>
+                    </h2>
+                    <p class="service-desc reveal-up" style="--reveal-idx:0">
+                        Characters, stories and worlds<br>
+                        built for the screen.
+                    </p>
+                    <a href="contact.html" class="service-link reveal-up" style="--reveal-idx:1" aria-label="Explore Web Series">
+                        <span>EXPLORE</span>
+                        <span class="service-link-arrow">&rarr;</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICE 03 — PHOTOSHOOT -->
+        <section class="service-section cinematic-zone-inner" id="svc-03">
+            <div class="service-bg-wrap">
+                <img src="assets/images/services/photoshoot.jpg" alt="Photoshoot" class="service-bg-img">
+                <div class="service-bg-overlay"></div>
+            </div>
+            <div class="service-content-wrap">
+                <div class="service-content">
+                    <span class="service-number">03</span>
+                    <h2 class="service-title kinetic-title-scroll">
+                        <span class="service-title-line">PHOTO</span>
+                        <span class="service-title-line">SHOOT</span>
+                    </h2>
+                    <p class="service-desc reveal-up" style="--reveal-idx:0">
+                        Editorial and commercial photography<br>
+                        with a cinematic visual language.
+                    </p>
+                    <a href="contact.html" class="service-link reveal-up" style="--reveal-idx:1" aria-label="Explore Photoshoot">
+                        <span>EXPLORE</span>
+                        <span class="service-link-arrow">&rarr;</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICE 04 — DOCUMENTARY -->
+        <section class="service-section cinematic-zone-inner" id="svc-04">
+            <div class="service-bg-wrap">
+                <img src="assets/images/services/documentary.jpg" alt="Documentary" class="service-bg-img">
+                <div class="service-bg-overlay"></div>
+            </div>
+            <div class="service-content-wrap">
+                <div class="service-content">
+                    <span class="service-number">04</span>
+                    <h2 class="service-title kinetic-title-scroll">
+                        <span class="service-title-line">DOCU</span>
+                        <span class="service-title-line">MENTARY</span>
+                    </h2>
+                    <p class="service-desc reveal-up" style="--reveal-idx:0">
+                        Real people.<br>
+                        Real stories.<br>
+                        Real emotion.
+                    </p>
+                    <a href="contact.html" class="service-link reveal-up" style="--reveal-idx:1" aria-label="Explore Documentary">
+                        <span>EXPLORE</span>
+                        <span class="service-link-arrow">&rarr;</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICE 05 — REELS & SHORT-FORM -->
+        <section class="service-section cinematic-zone-inner" id="svc-05">
+            <div class="service-bg-wrap">
+                <img src="assets/images/services/reels.jpg" alt="Reels and Short-Form" class="service-bg-img">
+                <div class="service-bg-overlay"></div>
+            </div>
+            <div class="service-content-wrap">
+                <div class="service-content">
+                    <span class="service-number">05</span>
+                    <h2 class="service-title kinetic-title-scroll">
+                        <span class="service-title-line">REELS &amp;</span>
+                        <span class="service-title-line">SHORT-FORM</span>
+                    </h2>
+                    <p class="service-desc reveal-up" style="--reveal-idx:0">
+                        Fast, engaging and cinematic content<br>
+                        built for modern audiences.
+                    </p>
+                    <a href="contact.html" class="service-link reveal-up" style="--reveal-idx:1" aria-label="Explore Reels and Short-Form">
+                        <span>EXPLORE</span>
+                        <span class="service-link-arrow">&rarr;</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- PAGE FOOTER -->
+    <footer class="page-footer cinematic-zone-inner" id="page-footer">
+        <div class="page-footer-inner">
+            <div class="page-footer-top">
+                <div class="page-footer-brand">
+                    <a href="index.html">KL 08 CREATIONS</a>
+                </div>
+                <nav class="page-footer-links" aria-label="Footer Navigation">
+                    <a href="work.html" class="page-footer-link">WORK</a>
+                    <a href="services.html" class="page-footer-link">SERVICES</a>
+                    <a href="about.html" class="page-footer-link">ABOUT</a>
+                    <a href="contact.html" class="page-footer-link">CONTACT</a>
+                </nav>
+            </div>
+            <div class="page-footer-contact">
+                <a href="mailto:hello@kl08creations.com" class="page-footer-email">hello@kl08creations.com</a>
+                <a href="tel:+918113988796" class="page-footer-phone-link" id="page-footer-phone" aria-label="Call +91 81139 88796">
+                    <span class="phone-fallback">+91 81139 88796</span>
+                </a>
+                <span class="page-footer-location">KERALA &bull; INDIA</span>
+            </div>
+            <div class="page-footer-credits">
+                <span>&copy; 2026 KL 08 CREATIONS</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="custom-cursor" aria-hidden="true">
+        <div class="cursor-trail cursor-trail-1"></div>
+        <div class="cursor-trail cursor-trail-2"></div>
+        <div class="cursor-trail cursor-trail-3"></div>
+        <div class="cursor-ring"></div>
+        <div class="cursor-dot"></div>
+        <div class="cursor-label">
+            <span class="cursor-label-text">VIEW</span>
+            <span class="cursor-label-arrow">&rarr;</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="pages.js"></script>
+</body>
+</html>

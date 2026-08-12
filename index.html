@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KL 08 CREATIONS — Stories That Move</title>
+    <meta name="description" content="KL 08 CREATIONS is a premier cinematic film production house in Kochi, Kerala, crafting high-end video arts, web series, feature films, and photography.">
+    
+    <!-- Google Fonts: Space Grotesk & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- SVG Grain Filter & Film Effects -->
+    <svg class="svg-filters" style="display:none;">
+        <filter id="film-grain">
+            <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch"/>
+            <feColorMatrix type="saturate" values="0"/>
+        </filter>
+    </svg>
+
+    <!-- Global Film Grain Canvas Overlay -->
+    <div class="grain-overlay" aria-hidden="true"></div>
+
+    <!-- Header — UNTOUCHED -->
+    <header class="header" id="site-header">
+        <div class="header-inner">
+            <a href="#" class="logo-container" aria-label="KL 08 CREATIONS Home">
+                <img src="assets/images/logo.jpg" alt="KL 08 CREATIONS" class="logo-image">
+            </a>
+
+            <nav class="desktop-nav" aria-label="Main Navigation">
+                <a href="work.html" class="nav-link">WORK</a>
+                <a href="services.html" class="nav-link">SERVICES</a>
+                <a href="about.html" class="nav-link">ABOUT</a>
+                <a href="contact.html" class="nav-link">CONTACT</a>
+            </nav>
+
+            <a href="mailto:hello@kl08creations.com" class="header-cta">
+                <span>START A PROJECT</span>
+                <span class="cta-arrow">&rarr;</span>
+            </a>
+
+            <button class="mobile-menu-toggle" id="menu-toggle" aria-expanded="false" aria-label="Toggle Navigation Menu">
+                <span class="menu-text">MENU</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Full-Screen Navigation Overlay — UNTOUCHED -->
+    <div class="mobile-nav-overlay" id="mobile-overlay" aria-hidden="true">
+        <div class="mobile-overlay-header">
+            <div class="logo-container">
+                <img src="assets/images/logo.jpg" alt="KL 08 CREATIONS" class="logo-image">
+            </div>
+            <button class="mobile-menu-close" id="menu-close" aria-label="Close Navigation Menu">
+                <span>CLOSE</span>
+            </button>
+        </div>
+        <div class="mobile-nav-content">
+            <nav class="mobile-nav-links">
+                <a href="work.html" class="mobile-link">WORK</a>
+                <a href="services.html" class="mobile-link">SERVICES</a>
+                <a href="about.html" class="mobile-link">ABOUT</a>
+                <a href="contact.html" class="mobile-link">CONTACT</a>
+            </nav>
+            <div class="mobile-nav-footer">
+                <a href="mailto:hello@kl08creations.com" class="mobile-cta">
+                    <span>START A PROJECT</span>
+                    <span class="cta-arrow">&rarr;</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Fixed Vertical Side Indicator — UNTOUCHED -->
+    <aside class="project-indicator-side" aria-label="Project Section Navigator">
+        <div class="indicator-item active" data-target="sec-01">
+            <span class="ind-number">01</span>
+            <span class="ind-line"></span>
+        </div>
+        <div class="indicator-item" data-target="sec-02">
+            <span class="ind-number">02</span>
+            <span class="ind-line"></span>
+        </div>
+        <div class="indicator-item" data-target="sec-03">
+            <span class="ind-number">03</span>
+            <span class="ind-line"></span>
+        </div>
+        <div class="indicator-item" data-target="sec-04">
+            <span class="ind-number">04</span>
+            <span class="ind-line"></span>
+        </div>
+        <div class="indicator-item" data-target="sec-05">
+            <span class="ind-number">05</span>
+            <span class="ind-line"></span>
+        </div>
+    </aside>
+
+    <!-- Main Content Wrapper -->
+    <main>
+        <!-- Cinematic Hero Section — UNTOUCHED -->
+        <section class="hero-section" id="hero">
+            <!-- Hero Visual Layer with Parallax & Zoom Container -->
+            <div class="hero-bg-wrapper" id="hero-bg-wrapper">
+                <div class="hero-bg-image" id="hero-bg-image" style="background-image: url('assets/images/cinematic_hero_bg.jpg');"></div>
+                <div class="hero-overlay"></div>
+                <div class="hero-vignette"></div>
+                <div class="hero-light-leak"></div>
+                <div class="hero-lens-flare"></div>
+            </div>
+
+            <!-- Hero Content Layer -->
+            <div class="hero-content-container" id="hero-content">
+                <div class="hero-tag-wrapper">
+                    <span class="hero-tagline-label">KL 08 CREATIONS</span>
+                </div>
+                
+                <h1 class="hero-headline">
+                    <span class="line-wrap"><span class="line-text">WE CREATE</span></span>
+                    <span class="line-wrap"><span class="line-text highlight-text">STORIES THAT MOVE.</span></span>
+                </h1>
+
+                <p class="hero-description">
+                    Video Arts &bull; Web Series &bull; Photography &bull; Documentaries &bull; Reels
+                </p>
+
+                <div class="hero-cta-wrapper">
+                    <a href="#sec-01" class="hero-cta-link">
+                        <span>EXPLORE OUR WORLD</span>
+                        <span class="cta-arrow">&rarr;</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Hero Bottom Details Bar -->
+            <div class="hero-bottom-bar" id="hero-bottom-bar">
+                <div class="hero-detail-left">
+                    <span>KOCHI &bull; KERALA &bull; INDIA</span>
+                </div>
+                
+                <div class="hero-detail-center">
+                    <a href="#sec-01" class="scroll-indicator" aria-label="Scroll to explore">
+                        <span class="scroll-text">SCROLL TO EXPLORE</span>
+                        <span class="scroll-line"></span>
+                    </a>
+                </div>
+                
+                <div class="hero-detail-right">
+                    <span>EST. 2026</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 01 — VIDEO ART -->
+        <section class="project-section cinematic-zone" id="sec-01" data-section-id="01">
+            <div class="project-tilt-container">
+                <div class="project-bg-wrapper">
+                    <img src="assets/images/video-art.jpg" alt="Video Art Project Frame" class="project-bg-image">
+                    <div class="project-overlay"></div>
+                    <div class="project-glare" aria-hidden="true"></div>
+                    <!-- Cinematic light sweep — plays once on section enter -->
+                    <div class="section-light-sweep" aria-hidden="true"></div>
+                </div>
+                <div class="project-content-container">
+                    <div class="project-meta-wrap">
+                        <span class="project-number reveal-item">01</span>
+                        <span class="project-category reveal-item">VIDEO ART</span>
+                    </div>
+                    <h2 class="project-title kinetic-title">
+                        <span class="title-line">
+                            <span class="title-mask"><span class="word">FRAMES</span></span>
+                        </span>
+                        <span class="title-line title-line--inline">
+                            <span class="title-mask"><span class="word">THAT</span></span>
+                            <span class="title-mask"><span class="word">MOVE.</span></span>
+                        </span>
+                    </h2>
+                    <p class="project-description reveal-item">
+                        Visual storytelling shaped through movement, light and emotion.
+                    </p>
+                    <a href="mailto:hello@kl08creations.com?subject=Video%20Art%20Inquiry" class="project-explore-link reveal-item cursor-hover-link">
+                        <span>EXPLORE</span>
+                        <span class="link-arrow">&rarr;</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 02 — PRODUCT PHOTOSHOOT -->
+        <section class="project-section cinematic-zone" id="sec-02" data-section-id="02">
+            <div class="project-tilt-container">
+                <div class="project-bg-wrapper">
+                    <img src="assets/images/product-photoshoot.jpg" alt="Product Photoshoot Project Frame" class="project-bg-image">
+                    <div class="project-overlay"></div>
+                    <div class="project-glare" aria-hidden="true"></div>
+                    <div class="section-light-sweep" aria-hidden="true"></div>
+                </div>
+                <div class="project-content-container">
+                    <div class="project-meta-wrap">
+                        <span class="project-number reveal-item">02</span>
+                        <span class="project-category reveal-item">PRODUCT PHOTOSHOOT</span>
+                    </div>
+                    <h2 class="project-title kinetic-title">
+                        <span class="title-line">
+                            <span class="title-mask"><span class="word">EVERY</span></span>
+                            <span class="title-mask"><span class="word">DETAIL</span></span>
+                        </span>
+                        <span class="title-line">
+                            <span class="title-mask"><span class="word">MATTERS.</span></span>
+                        </span>
+                    </h2>
+                    <p class="project-description reveal-item">
+                        Cinematic product imagery designed to make every detail stand out.
+                    </p>
+                    <a href="mailto:hello@kl08creations.com?subject=Product%20Photoshoot%20Inquiry" class="project-explore-link reveal-item cursor-hover-link">
+                        <span>EXPLORE</span>
+                        <span class="link-arrow">&rarr;</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 03 — WEB SERIES -->
+        <section class="project-section cinematic-zone" id="sec-03" data-section-id="03">
+            <div class="project-tilt-container">
+                <div class="project-bg-wrapper">
+                    <img src="assets/images/web-series.jpg" alt="Web Series Project Frame" class="project-bg-image">
+                    <div class="project-overlay"></div>
+                    <div class="project-glare" aria-hidden="true"></div>
+                    <div class="section-light-sweep" aria-hidden="true"></div>
+                </div>
+                <div class="project-content-container">
+                    <div class="project-meta-wrap">
+                        <span class="project-number reveal-item">03</span>
+                        <span class="project-category reveal-item">WEB SERIES</span>
+                    </div>
+                    <h2 class="project-title kinetic-title">
+                        <span class="title-line">
+                            <span class="title-mask"><span class="word">STORIES</span></span>
+                        </span>
+                        <span class="title-line title-line--inline">
+                            <span class="title-mask"><span class="word">WITHOUT</span></span>
+                            <span class="title-mask"><span class="word">LIMITS.</span></span>
+                        </span>
+                    </h2>
+                    <p class="project-description reveal-item">
+                        Characters, worlds and stories built for the screen.
+                    </p>
+                    <a href="mailto:hello@kl08creations.com?subject=Web%20Series%20Inquiry" class="project-explore-link reveal-item cursor-hover-link">
+                        <span>EXPLORE</span>
+                        <span class="link-arrow">&rarr;</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 04 — DOCUMENTARY -->
+        <section class="project-section cinematic-zone" id="sec-04" data-section-id="04">
+            <div class="project-tilt-container">
+                <div class="project-bg-wrapper">
+                    <img src="assets/images/documentary.jpg" alt="Documentary Project Frame" class="project-bg-image">
+                    <div class="project-overlay"></div>
+                    <div class="project-glare" aria-hidden="true"></div>
+                    <div class="section-light-sweep" aria-hidden="true"></div>
+                </div>
+                <div class="project-content-container">
+                    <div class="project-meta-wrap">
+                        <span class="project-number reveal-item">04</span>
+                        <span class="project-category reveal-item">DOCUMENTARY</span>
+                    </div>
+                    <h2 class="project-title kinetic-title">
+                        <span class="title-line title-line--inline">
+                            <span class="title-mask"><span class="word">REAL</span></span>
+                            <span class="title-mask"><span class="word">STORIES.</span></span>
+                        </span>
+                        <span class="title-line title-line--inline">
+                            <span class="title-mask"><span class="word">REAL</span></span>
+                            <span class="title-mask"><span class="word">EMOTION.</span></span>
+                        </span>
+                    </h2>
+                    <p class="project-description reveal-item">
+                        Capturing real people, real places and moments that deserve to be remembered.
+                    </p>
+                    <a href="mailto:hello@kl08creations.com?subject=Documentary%20Inquiry" class="project-explore-link reveal-item cursor-hover-link">
+                        <span>EXPLORE</span>
+                        <span class="link-arrow">&rarr;</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 05 — REELS -->
+        <section class="project-section cinematic-zone" id="sec-05" data-section-id="05">
+            <div class="project-tilt-container">
+                <div class="project-bg-wrapper">
+                    <img src="assets/images/reels.jpg" alt="Reels Project Frame" class="project-bg-image">
+                    <div class="project-overlay"></div>
+                    <div class="project-glare" aria-hidden="true"></div>
+                    <div class="section-light-sweep" aria-hidden="true"></div>
+                </div>
+                <div class="project-content-container">
+                    <div class="project-meta-wrap">
+                        <span class="project-number reveal-item">05</span>
+                        <span class="project-category reveal-item">REELS</span>
+                    </div>
+                    <h2 class="project-title kinetic-title">
+                        <span class="title-line title-line--inline">
+                            <span class="title-mask"><span class="word">SMALL</span></span>
+                            <span class="title-mask"><span class="word">FRAMES.</span></span>
+                        </span>
+                        <span class="title-line title-line--inline">
+                            <span class="title-mask"><span class="word">BIG</span></span>
+                            <span class="title-mask"><span class="word">IMPACT.</span></span>
+                        </span>
+                    </h2>
+                    <p class="project-description reveal-item">
+                        Short-form cinematic content designed to stop the scroll.
+                    </p>
+                    <a href="mailto:hello@kl08creations.com?subject=Reels%20Inquiry" class="project-explore-link reveal-item cursor-hover-link">
+                        <span>EXPLORE</span>
+                        <span class="link-arrow">&rarr;</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FINAL CINEMATIC CTA / FOOTER -->
+    <footer class="final-cinematic-footer cinematic-zone" id="footer">
+        <div class="final-footer-container">
+            <!-- Cinematic background number — decorative, aria-hidden -->
+            <div class="footer-bg-number" id="footer-bg-number" aria-hidden="true">08</div>
+
+            <div class="final-heading-wrap">
+                <p class="final-subtitle kinetic-line">
+                    <span class="word">HAVE</span>
+                    <span class="word">A</span>
+                    <span class="word">STORY</span>
+                    <span class="word">TO</span>
+                    <span class="word">TELL?</span>
+                </p>
+                <h2 class="final-title kinetic-title">
+                    <span class="title-line">
+                        <span class="title-mask"><span class="word">LET'S</span></span>
+                        <span class="title-mask"><span class="word">CREATE</span></span>
+                        <span class="title-mask"><span class="word">IT.</span></span>
+                    </span>
+                </h2>
+            </div>
+
+            <div class="final-cta-wrap">
+                <a href="mailto:hello@kl08creations.com" class="final-cta-button cursor-hover-cta">
+                    <span>START A PROJECT</span>
+                    <span class="cta-arrow">&rarr;</span>
+                </a>
+            </div>
+
+            <!-- Footer contact details — staggered cinematic reveal -->
+            <div class="footer-contact-wrap">
+                <!-- Email -->
+                <div class="footer-contact-item footer-email-wrap">
+                    <a href="mailto:hello@kl08creations.com" class="footer-email footer-reveal-item">
+                        <span>hello@kl08creations.com</span>
+                        <span class="contact-arrow">&rarr;</span>
+                    </a>
+                </div>
+
+                <!-- Phone — digit-by-digit cinematic reveal -->
+                <div class="footer-contact-item footer-phone-wrap">
+                    <a href="tel:+918113988796" class="footer-phone" id="footer-phone" aria-label="Call +91 81139 88796">
+                        <!-- JS will inject individual digit spans here.
+                             Fallback plain text for no-JS / reduced-motion: -->
+                        <span class="phone-fallback">+91 81139 88796</span>
+                    </a>
+                    
+                </div>
+
+                  <!-- ==============================
+     LAUNCH COUNTDOWN SECTION
+================================ -->
+
+<div class="launch-countdown-wrapper">
+
+    <div class="launch-countdown" id="launchCountdown">
+
+        <div class="countdown-item">
+            <span id="countdownDays">00</span>
+            <small>DAYS</small>
+        </div>
+
+        <div class="countdown-divider"></div>
+
+        <div class="countdown-item">
+            <span id="countdownHours">00</span>
+            <small>HOURS</small>
+        </div>
+
+        <div class="countdown-divider"></div>
+
+        <div class="countdown-item">
+            <span id="countdownMinutes">00</span>
+            <small>MINUTES</small>
+        </div>
+
+        <div class="countdown-divider"></div>
+
+        <div class="countdown-item">
+            <span id="countdownSeconds">00</span>
+            <small>SECONDS</small>
+        </div>
+
+    </div>
+
+</div>
+
+            </div>
+
+            <div class="final-credits-bar">
+                <div class="credits-left">
+                    <span class="credits-brand">KL 08 CREATIONS</span>
+                </div>
+                <div class="credits-center">
+                    <span>KERALA &bull; INDIA</span>
+                </div>
+                <div class="credits-right">
+                    <span>&copy; 2026 KL 08 CREATIONS</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Cursor (Project Sections Only) -->
+    <div class="custom-cursor" id="custom-cursor" aria-hidden="true">
+        <div class="cursor-trail cursor-trail-1"></div>
+        <div class="cursor-trail cursor-trail-2"></div>
+        <div class="cursor-trail cursor-trail-3"></div>
+        <div class="cursor-ring"></div>
+        <div class="cursor-dot"></div>
+        <div class="cursor-label">
+            <span class="cursor-label-text">VIEW</span>
+            <span class="cursor-label-arrow">&rarr;</span>
+        </div>
+    </div>
+
+    <link rel="stylesheet" href="pages.css">
+    <script src="script.js"></script>
+    <script src="pages.js"></script>
+</body>
+</html>
